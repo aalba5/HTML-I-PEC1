@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explora todos los destinos turísticos de España. Encuentra el lugar perfecto para tu próxima aventura.">
+    <meta name="keywords" content="destinos España, ciudades turísticas, lugares para visitar, turismo nacional">
+    <meta name="author" content="Ana">
+
+    <title>Destinos - Viajes Mágicos por España</title>
+
+    <link rel="stylesheet" href="styles/main.scss">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+    <header class="site-header">
+        <nav class="navbar" role="navigation" aria-label="Navegación principal">
+            <div class="container">
+                <div class="navbar-brand">
+                    <h1 class="logo">
+                        <a href="index.html" aria-label="Ir a inicio">
+                            <span class="logo-icon" aria-hidden="true">🌍</span>
+                            Viajes Mágicos
+                        </a>
+                    </h1>
+                </div>
+
+                <button class="navbar-toggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                </button>
+
+                <ul class="navbar-menu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="categoria.html" class="active" aria-current="page">Destinos</a></li>
+                    <li><a href="det1.html">Barcelona</a></li>
+                    <li><a href="det2.html">Sevilla</a></li>
+                    <li><a href="links.html">Enlaces</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="page-header">
+            <div class="container">
+                <h2 class="page-title">Nuestros Destinos</h2>
+                <nav aria-label="Breadcrumb" class="breadcrumb">
+                    <ol>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li aria-current="page">Destinos</li>
+                    </ol>
+                </nav>
+            </div>
+        </section>
+        <section class="filters" aria-label="Filtros de búsqueda">
+            <div class="container">
+                <h3 class="visually-hidden">Filtrar destinos</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="costa">Costa</button>
+                    <button class="filter-btn" data-filter="ciudad">Ciudad</button>
+                    <button class="filter-btn" data-filter="montana">Montaña</button>
+                    <button class="filter-btn" data-filter="cultural">Cultural</button>
+                </div>
+            </div>
+        </section>
+        <section class="destinations-list" aria-labelledby="destinations-list-title">
+            <div class="container">
+                <h3 id="destinations-list-title" class="visually-hidden">Lista de destinos turísticos</h3>
+
+                <div class="destinations-grid">
+                                        <article class="destination-item" data-category="ciudad costa cultural" >
+                        <a href="det1.html" class="destination-link">
+                            <div class="destination-image">
+                                <img src="images/barcelona-card.jpg" alt="Vista aérea de Barcelona con la Sagrada Familia" loading="lazy">
+                                <span class="destination-tag">Ciudad</span>
+                            </div>
+                            <div class="destination-content">
+                                <h3>Barcelona</h3>
+                                <p class="destination-region">Cataluña</p>
+                                <p class="destination-description">
+                                    Capital catalana que combina arquitectura modernista de Gaudí, playas mediterráneas
+                                    y una vibrante vida cultural. Descubre el Barrio Gótico, Las Ramblas y el Park Güell.
+                                </p>
+                                <div class="destination-features">
+                                    <span class="feature">🏛️ Cultura</span>
+                                    <span class="feature">🏖️ Playa</span>
+                                    <span class="feature">🍷 Gastronomía</span>
+                                </div>
+                                <span class="btn-link">Ver más detalles →</span>
+                            </div>
+                        </a>
+                    </article>
+
+                                        <article class="destination-item" data-category="ciudad cultural"  >
+                        <a href="det2.html" class="destination-link">
+                            <div class="destination-image">
+                                <img src="images/sevilla-card.jpg" alt="Torre de la Giralda en Sevilla" loading="lazy">
+                                <span class="destination-tag">Cultural</span>
+                            </div>
+                            <div class="destination-content">
+                                <h3>Sevilla</h3>
+                                <p class="destination-region">Andalucía</p>
+                                <p class="destination-description">
+                                    La capital andaluza te cautivará con su Catedral gótica, el Real Alcázar y
+                                    el encanto del barrio de Santa Cruz. Ciudad del flamenco y las tapas.
+                                </p>
+                                <div class="destination-features">
+                                    <span class="feature">🎭 Flamenco</span>
+                                    <span class="feature">🏛️ Historia</span>
+                                    <span class="feature">🌺 Tradición</span>
+                                </div>
+                                <span class="btn-link">Ver más detalles →</span>
+                            </div>
+                        </a>
+                    </article>
+
+                                        <article class="destination-item" data-category="ciudad cultural"  >
+                        <div class="destination-link">
+                            <div class="destination-image">
+                                <img src="images/madrid-card.jpg" alt="Palacio Real de Madrid" loading="lazy">
+                                <span class="destination-tag">Capital</span>
+                            </div>
+                            <div class="destination-content">
+                                <h3>Madrid</h3>
+                                <p class="destination-region">Comunidad de Madrid</p>
+                                <p class="destination-description">
+                                    La capital de España ofrece museos de fama mundial como el Prado, el bullicioso
+                                    ambiente de sus plazas y una incomparable vida nocturna.
+                                </p>
+                                <div class="destination-features">
+                                    <span class="feature">🎨 Museos</span>
+                                    <span class="feature">👑 Real</span>
+                                    <span class="feature">🌃 Vida nocturna</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                                        <article class="destination-item" data-category="ciudad costa cultural" >
+                        <div class="destination-link">
+                            <div class="destination-image">
+                                <img src="images/valencia-card.jpg" alt="Ciudad de las Artes y las Ciencias de Valencia" loading="lazy">
+                                <span class="destination-tag">Costa</span>
+                            </div>
+                            <div class="destination-content">
+                                <h3>Valencia</h3>
+                                <p class="destination-region">Comunidad Valenciana</p>
+                                <p class="destination-description">
+                                    Fusión perfecta entre tradición y modernidad. Playas urbanas, la Ciudad de las
+                                    Artes y las Ciencias, y la auténtica paella valenciana.
+                                </p>
+                                <div class="destination-features">
+                                    <span class="feature">🏖️ Playa</span>
+                                    <span class="feature">🥘 Paella</span>
+                                    <span class="feature">🔬 Ciencia</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                                        <article class="destination-item" data-category="costa montana cultural"  >
+                        <div class="destination-link">
+                            <div class="destination-image">
+                                <img src="images/sansebastian-card.jpg" alt="Playa de la Concha en San Sebastián" loading="lazy">
+                                <span class="destination-tag">Gastronómico</span>
+                            </div>
+                            <div class="destination-content">
+                                <h3>San Sebastián</h3>
+                                <p class="destination-region">País Vasco</p>
+                                <p class="destination-description">
+                                    Capital gastronómica con más estrellas Michelin por metro cuadrado.
+                                    Playas urbanas espectaculares y pintxos en el casco viejo.
+                                </p>
+                                <div class="destination-features">
+                                    <span class="feature">🍴 Michelin</span>
+                                    <span class="feature">🏖️ La Concha</span>
+                                    <span class="feature">🍷 Pintxos</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                                        <article class="destination-item" data-category="montana cultural"  >
+                        <div class="destination-link">
+                            <div class="destination-image">
+                                <img src="images/granada-card.jpg" alt="La Alhambra de Granada al atardecer" loading="lazy">
+                                <span class="destination-tag">Patrimonio</span>
+                            </div>
+                            <div class="destination-content">
+                                <h3>Granada</h3>
+                                <p class="destination-region">Andalucía</p>
+                                <p class="destination-description">
+                                    Ciudad de la Alhambra, donde el legado árabe se encuentra con Sierra Nevada.
+                                    Tapeo gratuito y barrios con encanto como el Albaicín.
+                                </p>
+                                <div class="destination-features">
+                                    <span class="feature">🕌 Alhambra</span>
+                                    <span class="feature">🏔️ Sierra Nevada</span>
+                                    <span class="feature">🍻 Tapas gratis</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                                        <article class="destination-item" data-category="cultural" >
+                        <div class="destination-link">
+                            <div class="destination-image">
+                                <img src="images/santiago-card.jpg" alt="Catedral de Santiago de Compostela" loading="lazy">
+                                <span class="destination-tag">Camino</span>
+                            </div>
+                            <div class="destination-content">
+                                <h3>Santiago de Compostela</h3>
+                                <p class="destination-region">Galicia</p>
+                                <p class="destination-description">
+                                    Meta del Camino de Santiago, con su impresionante catedral barroca.
+                                    Casco histórico Patrimonio de la Humanidad y deliciosos mariscos gallegos.
+                                </p>
+                                <div class="destination-features">
+                                    <span class="feature">⛪ Catedral</span>
+                                    <span class="feature">🚶 Camino</span>
+                                    <span class="feature">🦐 Marisco</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                                        <article class="destination-item" data-category="costa montana"  >
+                        <div class="destination-link">
+                            <div class="destination-image">
+                                <img src="images/mallorca-card.jpg" alt="Calas de Mallorca con aguas turquesas" loading="lazy">
+                                <span class="destination-tag">Isla</span>
+                            </div>
+                            <div class="destination-content">
+                                <h3>Palma de Mallorca</h3>
+                                <p class="destination-region">Islas Baleares</p>
+                                <p class="destination-description">
+                                    La perla del Mediterráneo con calas de ensueño, la Serra de Tramuntana
+                                    y un casco histórico dominado por la catedral gótica.
+                                </p>
+                                <div class="destination-features">
+                                    <span class="feature">🏝️ Calas</span>
+                                    <span class="feature">⛰️ Tramuntana</span>
+                                    <span class="feature">⛵ Náutico</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="load-more-container">
+                    <button class="btn btn-primary load-more" aria-label="Cargar más destinos">
+                        Ver más destinos
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sobre Nosotros</h3>
+                    <p>Viajes Mágicos es tu portal de confianza para descubrir los mejores destinos de España.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="categoria.html">Destinos</a></li>
+                        <li><a href="links.html">Enlaces y Fuentes</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Síguenos</h3>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Viajes Mágicos por España. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="scripts/main.js"></script>
+</body>
+</html>

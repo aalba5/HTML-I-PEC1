@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubre los destinos más mágicos de España. Guías de viaje, alojamientos y experiencias únicas para tu próxima aventura.">
+    <meta name="keywords" content="viajes, España, turismo, destinos, vacaciones, guías de viaje">
+    <meta name="author" content="Ana">
+
+    <meta property="og:title" content="Viajes Mágicos por España">
+    <meta property="og:description" content="Descubre los destinos más mágicos de España">
+    <meta property="og:type" content="website">
+
+    <title>Viajes Mágicos por España - Tu Portal de Turismo Nacional</title>
+
+    <link rel="stylesheet" href="styles/main.scss">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+    <header class="site-header">
+        <nav class="navbar" role="navigation" aria-label="Navegación principal">
+            <div class="container">
+                <div class="navbar-brand">
+                    <h1 class="logo">
+                        <span class="logo-icon" aria-hidden="true">🌍</span>
+                        Viajes Mágicos
+                    </h1>
+                </div>
+
+                <button class="navbar-toggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                </button>
+
+                <ul class="navbar-menu">
+                    <li><a href="index.html" class="active" aria-current="page">Inicio</a></li>
+                    <li><a href="categoria.html">Destinos</a></li>
+                    <li><a href="det1.html">Barcelona</a></li>
+                    <li><a href="det2.html">Sevilla</a></li>
+                    <li><a href="links.html">Enlaces</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <h2 id="hero-title" class="hero-title">
+                    <span class="typed-text"></span>
+                </h2>
+                <p class="hero-subtitle">Explora los rincones más fascinantes de España</p>
+                <a href="categoria.html" class="btn btn-primary">Descubre Destinos</a>
+            </div>
+            <div class="hero-image" role="img" aria-label="Vista panorámica de paisajes españoles"></div>
+        </section>
+        <section class="features" aria-labelledby="features-title">
+            <div class="container">
+                <h2 id="features-title" class="section-title">¿Por qué viajar con nosotros?</h2>
+
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">🗺️</div>
+                        <h3>Guías Detalladas</h3>
+                        <p>Información completa sobre cada destino, con mapas interactivos y consejos locales para aprovechar al máximo tu viaje.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">🏨</div>
+                        <h3>Alojamientos Seleccionados</h3>
+                        <p>Hoteles, hostales y casas rurales verificadas, con las mejores relaciones calidad-precio en cada ciudad.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">🎭</div>
+                        <h3>Experiencias Únicas</h3>
+                        <p>Actividades culturales, gastronómicas y de aventura que te permitirán conocer la auténtica esencia de España.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="destinations-preview" aria-labelledby="destinations-title">
+            <div class="container">
+                <h2 id="destinations-title" class="section-title">Destinos Populares</h2>
+
+                <div class="destinations-grid">
+                    <article class="destination-card">
+                        <img src="images/barcelona-thumb.jpg" alt="Vista de la Sagrada Familia en Barcelona" loading="lazy">
+                        <div class="destination-info">
+                            <h3>Barcelona</h3>
+                            <p>La ciudad cosmopolita del Mediterráneo, con arquitectura modernista y playas urbanas.</p>
+                            <a href="det1.html" class="btn btn-outline">Explorar Barcelona</a>
+                        </div>
+                    </article>
+
+                    <article class="destination-card">
+                        <img src="images/sevilla-thumb.jpg" alt="Plaza de España en Sevilla" loading="lazy">
+                        <div class="destination-info">
+                            <h3>Sevilla</h3>
+                            <p>Capital andaluza llena de historia, flamenco y la majestuosa Catedral con la Giralda.</p>
+                            <a href="det2.html" class="btn btn-outline">Descubrir Sevilla</a>
+                        </div>
+                    </article>
+
+                    <article class="destination-card">
+                        <img src="images/madrid-thumb.jpg" alt="Gran Vía de Madrid al atardecer" loading="lazy">
+                        <div class="destination-info">
+                            <h3>Madrid</h3>
+                            <p>La vibrante capital española con museos de clase mundial y vida nocturna incomparable.</p>
+                            <a href="categoria.html" class="btn btn-outline">Ver más destinos</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="newsletter" aria-labelledby="newsletter-title">
+            <div class="container">
+                <h2 id="newsletter-title" class="section-title">Suscríbete a nuestro boletín</h2>
+                <p>Recibe las mejores ofertas y consejos de viaje directamente en tu correo</p>
+
+                <form class="newsletter-form" aria-label="Formulario de suscripción">
+                    <div class="form-group">
+                        <label for="email" class="visually-hidden">Correo electrónico</label>
+                        <input type="email" id="email" name="email" placeholder="Tu correo electrónico" required aria-required="true">
+                        <button type="submit" class="btn btn-primary">Suscribirse</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sobre Nosotros</h3>
+                    <p>Viajes Mágicos es tu portal de confianza para descubrir los mejores destinos de España.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="categoria.html">Destinos</a></li>
+                        <li><a href="links.html">Enlaces y Fuentes</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p>Email: info@viajesmagicos.es</p>
+                    <p>Teléfono: +34 900 123 456</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Viajes Mágicos por España. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    <script type="module" src="scripts/main.js"></script>
+</body>
+</html>
